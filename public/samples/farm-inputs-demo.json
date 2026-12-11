@@ -1,0 +1,1505 @@
+{
+  "note": "DEMO DATA for testing AgriMind-AI",
+  "data": [
+    {
+      "date": "2025-01-01",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Fertilizer NPK",
+      "quantity": 40.8,
+      "unit": "kg",
+      "cost_usd": 412,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-01-03",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Urea",
+      "quantity": 63.3,
+      "unit": "kg",
+      "cost_usd": 361,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-01-05",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Seeds",
+      "quantity": 20.1,
+      "unit": "kg",
+      "cost_usd": 418,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-01-07",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Pesticide",
+      "quantity": 20.9,
+      "unit": "kg",
+      "cost_usd": 97,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-01-09",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Irrigation water",
+      "quantity": 51.7,
+      "unit": "m3",
+      "cost_usd": 352,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-01-11",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Fertilizer NPK",
+      "quantity": 49.3,
+      "unit": "kg",
+      "cost_usd": 79,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-01-13",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Urea",
+      "quantity": 47.1,
+      "unit": "kg",
+      "cost_usd": 377,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-01-15",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Seeds",
+      "quantity": 40.2,
+      "unit": "kg",
+      "cost_usd": 134,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-01-17",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Pesticide",
+      "quantity": 56.7,
+      "unit": "kg",
+      "cost_usd": 395,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-01-19",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Irrigation water",
+      "quantity": 59.3,
+      "unit": "m3",
+      "cost_usd": 173,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-01-21",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Fertilizer NPK",
+      "quantity": 64.5,
+      "unit": "kg",
+      "cost_usd": 393,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-01-23",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Urea",
+      "quantity": 50.5,
+      "unit": "kg",
+      "cost_usd": 398,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-01-25",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Seeds",
+      "quantity": 97.7,
+      "unit": "kg",
+      "cost_usd": 283,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-01-27",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Pesticide",
+      "quantity": 40.9,
+      "unit": "kg",
+      "cost_usd": 483,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-01-29",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Irrigation water",
+      "quantity": 36.8,
+      "unit": "m3",
+      "cost_usd": 255,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-01-31",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Fertilizer NPK",
+      "quantity": 75.1,
+      "unit": "kg",
+      "cost_usd": 226,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-02-02",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Urea",
+      "quantity": 43.8,
+      "unit": "kg",
+      "cost_usd": 159,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-02-04",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Seeds",
+      "quantity": 75.3,
+      "unit": "kg",
+      "cost_usd": 227,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-02-06",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Pesticide",
+      "quantity": 92.2,
+      "unit": "kg",
+      "cost_usd": 137,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-02-08",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Irrigation water",
+      "quantity": 85.3,
+      "unit": "m3",
+      "cost_usd": 269,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-02-10",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Fertilizer NPK",
+      "quantity": 68.4,
+      "unit": "kg",
+      "cost_usd": 366,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-02-12",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Urea",
+      "quantity": 80.7,
+      "unit": "kg",
+      "cost_usd": 175,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-02-14",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Seeds",
+      "quantity": 67.4,
+      "unit": "kg",
+      "cost_usd": 396,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-02-16",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Pesticide",
+      "quantity": 56.4,
+      "unit": "kg",
+      "cost_usd": 121,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-02-18",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Irrigation water",
+      "quantity": 21.7,
+      "unit": "m3",
+      "cost_usd": 341,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-02-20",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Fertilizer NPK",
+      "quantity": 99.2,
+      "unit": "kg",
+      "cost_usd": 295,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-02-22",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Urea",
+      "quantity": 43.7,
+      "unit": "kg",
+      "cost_usd": 375,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-02-24",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Seeds",
+      "quantity": 85.7,
+      "unit": "kg",
+      "cost_usd": 275,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-02-26",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Pesticide",
+      "quantity": 76,
+      "unit": "kg",
+      "cost_usd": 164,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-02-28",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Irrigation water",
+      "quantity": 79.5,
+      "unit": "m3",
+      "cost_usd": 326,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-03-02",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Fertilizer NPK",
+      "quantity": 81.4,
+      "unit": "kg",
+      "cost_usd": 117,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-03-04",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Urea",
+      "quantity": 79.3,
+      "unit": "kg",
+      "cost_usd": 89,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-03-06",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Seeds",
+      "quantity": 42,
+      "unit": "kg",
+      "cost_usd": 334,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-03-08",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Pesticide",
+      "quantity": 49.9,
+      "unit": "kg",
+      "cost_usd": 201,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-03-10",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Irrigation water",
+      "quantity": 87.9,
+      "unit": "m3",
+      "cost_usd": 80,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-03-12",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Fertilizer NPK",
+      "quantity": 82.3,
+      "unit": "kg",
+      "cost_usd": 66,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-03-14",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Urea",
+      "quantity": 65.3,
+      "unit": "kg",
+      "cost_usd": 301,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-03-16",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Seeds",
+      "quantity": 77.4,
+      "unit": "kg",
+      "cost_usd": 55,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-03-18",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Pesticide",
+      "quantity": 99.9,
+      "unit": "kg",
+      "cost_usd": 425,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-03-20",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Irrigation water",
+      "quantity": 34.7,
+      "unit": "m3",
+      "cost_usd": 308,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-03-22",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Fertilizer NPK",
+      "quantity": 83.5,
+      "unit": "kg",
+      "cost_usd": 473,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-03-24",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Urea",
+      "quantity": 31,
+      "unit": "kg",
+      "cost_usd": 84,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-03-26",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Seeds",
+      "quantity": 52.8,
+      "unit": "kg",
+      "cost_usd": 362,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-03-28",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Pesticide",
+      "quantity": 59.6,
+      "unit": "kg",
+      "cost_usd": 441,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-03-30",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Irrigation water",
+      "quantity": 51.7,
+      "unit": "m3",
+      "cost_usd": 250,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-04-01",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Fertilizer NPK",
+      "quantity": 26.3,
+      "unit": "kg",
+      "cost_usd": 69,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-04-03",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Urea",
+      "quantity": 88.3,
+      "unit": "kg",
+      "cost_usd": 213,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-04-05",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Seeds",
+      "quantity": 77.8,
+      "unit": "kg",
+      "cost_usd": 463,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-04-07",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Pesticide",
+      "quantity": 79.5,
+      "unit": "kg",
+      "cost_usd": 409,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-04-09",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Irrigation water",
+      "quantity": 91.6,
+      "unit": "m3",
+      "cost_usd": 198,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-04-11",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Fertilizer NPK",
+      "quantity": 22.9,
+      "unit": "kg",
+      "cost_usd": 428,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-04-13",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Urea",
+      "quantity": 68.1,
+      "unit": "kg",
+      "cost_usd": 422,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-04-15",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Seeds",
+      "quantity": 35.9,
+      "unit": "kg",
+      "cost_usd": 496,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-04-17",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Pesticide",
+      "quantity": 48.6,
+      "unit": "kg",
+      "cost_usd": 61,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-04-19",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Irrigation water",
+      "quantity": 62.9,
+      "unit": "m3",
+      "cost_usd": 193,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-04-21",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Fertilizer NPK",
+      "quantity": 57.2,
+      "unit": "kg",
+      "cost_usd": 200,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-04-23",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Urea",
+      "quantity": 32.7,
+      "unit": "kg",
+      "cost_usd": 267,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-04-25",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Seeds",
+      "quantity": 76.6,
+      "unit": "kg",
+      "cost_usd": 119,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-04-27",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Pesticide",
+      "quantity": 65.9,
+      "unit": "kg",
+      "cost_usd": 275,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-04-29",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Irrigation water",
+      "quantity": 87.2,
+      "unit": "m3",
+      "cost_usd": 353,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-05-01",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Fertilizer NPK",
+      "quantity": 68.8,
+      "unit": "kg",
+      "cost_usd": 149,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-05-03",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Urea",
+      "quantity": 26.4,
+      "unit": "kg",
+      "cost_usd": 497,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-05-05",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Seeds",
+      "quantity": 55,
+      "unit": "kg",
+      "cost_usd": 293,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-05-07",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Pesticide",
+      "quantity": 73.7,
+      "unit": "kg",
+      "cost_usd": 440,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-05-09",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Irrigation water",
+      "quantity": 74.3,
+      "unit": "m3",
+      "cost_usd": 170,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-05-11",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Fertilizer NPK",
+      "quantity": 82.8,
+      "unit": "kg",
+      "cost_usd": 196,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-05-13",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Urea",
+      "quantity": 94.9,
+      "unit": "kg",
+      "cost_usd": 388,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-05-15",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Seeds",
+      "quantity": 96.5,
+      "unit": "kg",
+      "cost_usd": 476,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-05-17",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Pesticide",
+      "quantity": 60.5,
+      "unit": "kg",
+      "cost_usd": 147,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-05-19",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Irrigation water",
+      "quantity": 48.4,
+      "unit": "m3",
+      "cost_usd": 452,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-05-21",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Fertilizer NPK",
+      "quantity": 74.3,
+      "unit": "kg",
+      "cost_usd": 119,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-05-23",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Urea",
+      "quantity": 71.8,
+      "unit": "kg",
+      "cost_usd": 447,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-05-25",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Seeds",
+      "quantity": 43.5,
+      "unit": "kg",
+      "cost_usd": 70,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-05-27",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Pesticide",
+      "quantity": 76,
+      "unit": "kg",
+      "cost_usd": 99,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-05-29",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Irrigation water",
+      "quantity": 98.3,
+      "unit": "m3",
+      "cost_usd": 259,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-05-31",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Fertilizer NPK",
+      "quantity": 51.1,
+      "unit": "kg",
+      "cost_usd": 417,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-06-02",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Urea",
+      "quantity": 99.9,
+      "unit": "kg",
+      "cost_usd": 424,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-06-04",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Seeds",
+      "quantity": 98.7,
+      "unit": "kg",
+      "cost_usd": 208,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-06-06",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Pesticide",
+      "quantity": 30.4,
+      "unit": "kg",
+      "cost_usd": 169,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-06-08",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Irrigation water",
+      "quantity": 34.4,
+      "unit": "m3",
+      "cost_usd": 83,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-06-10",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Fertilizer NPK",
+      "quantity": 73.5,
+      "unit": "kg",
+      "cost_usd": 277,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-06-12",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Urea",
+      "quantity": 33,
+      "unit": "kg",
+      "cost_usd": 384,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-06-14",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Seeds",
+      "quantity": 52.2,
+      "unit": "kg",
+      "cost_usd": 241,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-06-16",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Pesticide",
+      "quantity": 59.8,
+      "unit": "kg",
+      "cost_usd": 93,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-06-18",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Irrigation water",
+      "quantity": 83.9,
+      "unit": "m3",
+      "cost_usd": 312,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-06-20",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Fertilizer NPK",
+      "quantity": 38.1,
+      "unit": "kg",
+      "cost_usd": 193,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-06-22",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Urea",
+      "quantity": 22.1,
+      "unit": "kg",
+      "cost_usd": 83,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-06-24",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Seeds",
+      "quantity": 24.9,
+      "unit": "kg",
+      "cost_usd": 302,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-06-26",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Pesticide",
+      "quantity": 88.5,
+      "unit": "kg",
+      "cost_usd": 304,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-06-28",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Irrigation water",
+      "quantity": 89.2,
+      "unit": "m3",
+      "cost_usd": 249,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-06-30",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Fertilizer NPK",
+      "quantity": 47.1,
+      "unit": "kg",
+      "cost_usd": 443,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-07-02",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Urea",
+      "quantity": 64,
+      "unit": "kg",
+      "cost_usd": 440,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-07-04",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Seeds",
+      "quantity": 36.5,
+      "unit": "kg",
+      "cost_usd": 254,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-07-06",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Pesticide",
+      "quantity": 70.1,
+      "unit": "kg",
+      "cost_usd": 98,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-07-08",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Irrigation water",
+      "quantity": 64.7,
+      "unit": "m3",
+      "cost_usd": 73,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-07-10",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Fertilizer NPK",
+      "quantity": 72.4,
+      "unit": "kg",
+      "cost_usd": 376,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-07-12",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Urea",
+      "quantity": 61.1,
+      "unit": "kg",
+      "cost_usd": 157,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-07-14",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Seeds",
+      "quantity": 48.1,
+      "unit": "kg",
+      "cost_usd": 281,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-07-16",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Pesticide",
+      "quantity": 51.7,
+      "unit": "kg",
+      "cost_usd": 378,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-07-18",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Irrigation water",
+      "quantity": 61.8,
+      "unit": "m3",
+      "cost_usd": 455,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-07-20",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Fertilizer NPK",
+      "quantity": 86.5,
+      "unit": "kg",
+      "cost_usd": 337,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-07-22",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Urea",
+      "quantity": 60.8,
+      "unit": "kg",
+      "cost_usd": 283,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-07-24",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Seeds",
+      "quantity": 90.9,
+      "unit": "kg",
+      "cost_usd": 169,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-07-26",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Pesticide",
+      "quantity": 38.2,
+      "unit": "kg",
+      "cost_usd": 219,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-07-28",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Irrigation water",
+      "quantity": 97.8,
+      "unit": "m3",
+      "cost_usd": 243,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-07-30",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Fertilizer NPK",
+      "quantity": 64.7,
+      "unit": "kg",
+      "cost_usd": 390,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-08-01",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Urea",
+      "quantity": 89,
+      "unit": "kg",
+      "cost_usd": 373,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-08-03",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Seeds",
+      "quantity": 99.1,
+      "unit": "kg",
+      "cost_usd": 57,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-08-05",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Pesticide",
+      "quantity": 25.8,
+      "unit": "kg",
+      "cost_usd": 345,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-08-07",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Irrigation water",
+      "quantity": 81.3,
+      "unit": "m3",
+      "cost_usd": 426,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-08-09",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Fertilizer NPK",
+      "quantity": 56.1,
+      "unit": "kg",
+      "cost_usd": 204,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-08-11",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Urea",
+      "quantity": 61.5,
+      "unit": "kg",
+      "cost_usd": 110,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-08-13",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Seeds",
+      "quantity": 33.5,
+      "unit": "kg",
+      "cost_usd": 277,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-08-15",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Pesticide",
+      "quantity": 44.9,
+      "unit": "kg",
+      "cost_usd": 298,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-08-17",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Irrigation water",
+      "quantity": 24.6,
+      "unit": "m3",
+      "cost_usd": 403,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-08-19",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Fertilizer NPK",
+      "quantity": 28.5,
+      "unit": "kg",
+      "cost_usd": 321,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-08-21",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Urea",
+      "quantity": 61.3,
+      "unit": "kg",
+      "cost_usd": 356,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-08-23",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Seeds",
+      "quantity": 44.5,
+      "unit": "kg",
+      "cost_usd": 121,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-08-25",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Pesticide",
+      "quantity": 55.4,
+      "unit": "kg",
+      "cost_usd": 344,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-08-27",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Irrigation water",
+      "quantity": 79.6,
+      "unit": "m3",
+      "cost_usd": 307,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-08-29",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Fertilizer NPK",
+      "quantity": 46.2,
+      "unit": "kg",
+      "cost_usd": 288,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-08-31",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Urea",
+      "quantity": 24,
+      "unit": "kg",
+      "cost_usd": 296,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-09-02",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Seeds",
+      "quantity": 52.1,
+      "unit": "kg",
+      "cost_usd": 119,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-09-04",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Pesticide",
+      "quantity": 39.5,
+      "unit": "kg",
+      "cost_usd": 117,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-09-06",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Irrigation water",
+      "quantity": 69.1,
+      "unit": "m3",
+      "cost_usd": 74,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-09-08",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Fertilizer NPK",
+      "quantity": 88.7,
+      "unit": "kg",
+      "cost_usd": 92,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-09-10",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Urea",
+      "quantity": 63.9,
+      "unit": "kg",
+      "cost_usd": 227,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-09-12",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Seeds",
+      "quantity": 23.7,
+      "unit": "kg",
+      "cost_usd": 437,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-09-14",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Pesticide",
+      "quantity": 21,
+      "unit": "kg",
+      "cost_usd": 392,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-09-16",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Irrigation water",
+      "quantity": 84.7,
+      "unit": "m3",
+      "cost_usd": 192,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-09-18",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Fertilizer NPK",
+      "quantity": 84.8,
+      "unit": "kg",
+      "cost_usd": 332,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-09-20",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Urea",
+      "quantity": 99.3,
+      "unit": "kg",
+      "cost_usd": 213,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-09-22",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Seeds",
+      "quantity": 32.5,
+      "unit": "kg",
+      "cost_usd": 439,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-09-24",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Pesticide",
+      "quantity": 31.7,
+      "unit": "kg",
+      "cost_usd": 159,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-09-26",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Irrigation water",
+      "quantity": 77.5,
+      "unit": "m3",
+      "cost_usd": 164,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-09-28",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Fertilizer NPK",
+      "quantity": 40.4,
+      "unit": "kg",
+      "cost_usd": 448,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-09-30",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Urea",
+      "quantity": 93.6,
+      "unit": "kg",
+      "cost_usd": 349,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-10-02",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Seeds",
+      "quantity": 38.5,
+      "unit": "kg",
+      "cost_usd": 52,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-10-04",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Pesticide",
+      "quantity": 73.4,
+      "unit": "kg",
+      "cost_usd": 199,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-10-06",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Irrigation water",
+      "quantity": 88.1,
+      "unit": "m3",
+      "cost_usd": 264,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-10-08",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Fertilizer NPK",
+      "quantity": 54.1,
+      "unit": "kg",
+      "cost_usd": 178,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-10-10",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Urea",
+      "quantity": 93.2,
+      "unit": "kg",
+      "cost_usd": 163,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-10-12",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Seeds",
+      "quantity": 31.3,
+      "unit": "kg",
+      "cost_usd": 385,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-10-14",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Pesticide",
+      "quantity": 69.5,
+      "unit": "kg",
+      "cost_usd": 479,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-10-16",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Irrigation water",
+      "quantity": 80.3,
+      "unit": "m3",
+      "cost_usd": 459,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-10-18",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Fertilizer NPK",
+      "quantity": 75.4,
+      "unit": "kg",
+      "cost_usd": 212,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-10-20",
+      "farm": "Sharqia Sun Farms",
+      "region": "Sharqia",
+      "input": "Urea",
+      "quantity": 50.7,
+      "unit": "kg",
+      "cost_usd": 398,
+      "supplier": "Green Grow Co."
+    },
+    {
+      "date": "2025-10-22",
+      "farm": "Fayoum Organic Co-op",
+      "region": "Fayoum",
+      "input": "Seeds",
+      "quantity": 55.8,
+      "unit": "kg",
+      "cost_usd": 445,
+      "supplier": "Nile Agro Inputs"
+    },
+    {
+      "date": "2025-10-24",
+      "farm": "Hassan Green Fields",
+      "region": "Beheira",
+      "input": "Pesticide",
+      "quantity": 77.5,
+      "unit": "kg",
+      "cost_usd": 409,
+      "supplier": "Delta Supplies"
+    },
+    {
+      "date": "2025-10-26",
+      "farm": "Delta Harvest Farm",
+      "region": "Dakahlia",
+      "input": "Irrigation water",
+      "quantity": 36.3,
+      "unit": "m3",
+      "cost_usd": 87,
+      "supplier": "Green Grow Co."
+    }
+  ]
+}
